@@ -1,0 +1,26 @@
+{
+    "name": "alex/webgis-kmeans",
+    "description": "projek sistem informasi prediksi kerusakan jalan kmeans",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Alex\\WebgisKmeans\\": "src/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.2" 
+        }
+    },
+    "authors": [
+        {
+            "name": "alex",
+            "email": "mfauzanamri27@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6",
+        "monolog/monolog": "^3.9"
+    }
+    
+}
